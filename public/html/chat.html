@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat Design</title>
+  <link rel="stylesheet" href="../css/chat.css">
+</head>
+
+<body>
+  <div class="sidebar">
+    <h2>Chats</h2>
+    <a id="logout">Logout</a>
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="search...">
+      <button id="searchBtn">search</button>
+    </div>
+    <div class="chat-list"></div>
+  </div>
+
+  <div class="chat-window">
+    <div class="chat-header">choose a chat</div>
+    <div class="chat-messages"></div>
+    <div class="chat-input">
+      <input type="text" placeholder="اكتب رسالة...">
+      <button>send</button>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="../js/home.js"></script>
+</body>
+
+</html>
